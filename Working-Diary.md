@@ -1,4 +1,4 @@
-Here you can see when someone worked on the project, what she did, and how long it took her.
+An overview of our progress and a simple time tracker.
 
     Date: 28 Jan 2021
     Number of hours: 2
