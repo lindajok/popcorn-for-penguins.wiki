@@ -6,3 +6,7 @@ An overview of our progress and a simple time tracker.
     Brief note on what you worked on: Starting with the week 2 assignments (user input, loop, quit, print     
     contents of retrieved documents)
 
+    Date: 29 Jan 2021
+    Number of hours: 
+    Name of team member: Mája
+    Brief note on what you worked on: Creating issues for week 2 assignment
