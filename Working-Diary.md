@@ -6,6 +6,11 @@ An overview of our progress and a simple time tracker.
     Brief note on what you worked on: Starting with the week 2 assignments (user input, loop, quit, print     
     contents of retrieved documents)
 
+    Date: 28 Jan 2021
+    Number of hours: 1
+    Name of team member: Linda
+    Brief note on what you worked on: Week 2 assignment (index all words containing alpha-numerical characters)
+
     Date: 29 Jan 2021
     Number of hours: 
     Name of team member: Mája
