@@ -15,3 +15,10 @@ An overview of our progress and a simple time tracker.
     Number of hours: 
     Name of team member: Mája
     Brief note on what you worked on: Creating issues for week 2 assignment
+
+    Date: 30 Jan 2021
+    Number of hours: 2.5
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: Issue #6: wrote to search engine code
+
+
