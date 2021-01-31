@@ -10,7 +10,7 @@
     Date: 28 Jan 2021
     Number of hours: 1
     Name of team member: Linda
-    Brief note on what you worked on: Week 2 assignment (index all words containing alpha-numerical characters)
+    Brief note on what you worked on: Assignment part 2 (index all words containing alpha-numerical characters)
 
     Date: 29 Jan 2021
     Number of hours: 
@@ -25,7 +25,7 @@
     Date: 30 Jan 2021
     Number of hours: 2
     Name of team member: Linda
-    Brief note on what you worked on: assignment part 5 (read a file, remove newlines, remove html tags, list of strings of articles)
+    Brief note on what you worked on: Assignment part 5 (read a file, remove newlines, remove html tags, list of strings of articles)
 
 ## WEEK 1
 
