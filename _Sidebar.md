@@ -1,4 +1,4 @@
-# [HOME](https://github.com/lindajok/popcorn-for-penguins/wiki)
+### [HOME](https://github.com/lindajok/popcorn-for-penguins/wiki)
 
 ### Work-related stuff:
 
