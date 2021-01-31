@@ -23,7 +23,7 @@
     Brief note on what you worked on: Issue #6: wrote to search engine code
 
     Date: 30 Jan 2021
-    Number of hours: 2
+    Number of hours: 3
     Name of team member: Linda
     Brief note on what you worked on: Assignment part 5 (read a file, remove newlines, remove html tags, make a list of strings of articles)
 
