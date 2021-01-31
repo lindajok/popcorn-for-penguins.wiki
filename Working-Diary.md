@@ -1,6 +1,6 @@
 An overview of our progress and a simple time tracker.
 
-# WEEK1
+# WEEK 2
     Date: 28 Jan 2021
     Number of hours: 2
     Name of team member: Mája, Anna-Erika, Linda
@@ -22,4 +22,5 @@ An overview of our progress and a simple time tracker.
     Name of team member: Anna-Erika
     Brief note on what you worked on: Issue #6: wrote to search engine code
 
+## WEEK 1
 
