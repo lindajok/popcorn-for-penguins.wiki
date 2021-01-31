@@ -13,9 +13,10 @@
     Brief note on what you worked on: Assignment part 2 (index all words containing alpha-numerical characters)
 
     Date: 29 Jan 2021
-    Number of hours: 
+    Number of hours: 2
     Name of team member: Mája
-    Brief note on what you worked on: Creating issues for week 2 assignment
+    Brief note on what you worked on: Creating issues for week 2 assignment, handled KeyError crashes in the search engine code,
+    added 100 and 1000 articles extracted from English Wikipedia to our folder, tested our search engine
 
     Date: 30 Jan 2021
     Number of hours: 2.5
@@ -27,9 +28,19 @@
     Name of team member: Linda
     Brief note on what you worked on: Assignment part 5 (read a file, remove newlines, remove html tags, make a list of strings of articles)
 
+    Date: 31 Jan 2021
+    Number of hours: 
+    Name of team member: Mája
+    Brief note on what you worked on: cleaned the code a bit, completed issue #6 and #10
+
 ## WEEK 1
 
     Date: 22 Jan 2021
     Number of hours: 3
     Name of team member: Linda
     Brief note on what you worked on: Text mining from yle.fi
+
+    Date: 23 Jan 2021
+    Number of hours: 1
+    Name of team member: Mája
+    Brief note on what you worked on: HTML code
