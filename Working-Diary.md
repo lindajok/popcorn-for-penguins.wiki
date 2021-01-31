@@ -29,9 +29,9 @@
     Brief note on what you worked on: Assignment part 5 (read a file, remove newlines, remove html tags, make a list of strings of articles)
 
     Date: 31 Jan 2021
-    Number of hours: 
+    Number of hours: 2.5
     Name of team member: Mája
-    Brief note on what you worked on: cleaned the code a bit, completed issue #6 and #10
+    Brief note on what you worked on: cleaned the code a bit, completed issue #6, #10, and #9
 
 ## WEEK 1
 
