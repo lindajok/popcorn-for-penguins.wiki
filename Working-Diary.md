@@ -1,6 +1,6 @@
-An overview of our progress and a simple time tracker.
+### An overview of our progress and a simple time tracker.
 
-# WEEK 2
+## WEEK 2
     Date: 28 Jan 2021
     Number of hours: 2
     Name of team member: Mája, Anna-Erika, Linda
@@ -22,5 +22,14 @@ An overview of our progress and a simple time tracker.
     Name of team member: Anna-Erika
     Brief note on what you worked on: Issue #6: wrote to search engine code
 
+    Date: 30 Jan 2021
+    Number of hours: 2
+    Name of team member: Linda
+    Brief note on what you worked on: assignment part 5 (read a file, remove newlines, remove html tags, list of strings of articles)
+
 ## WEEK 1
 
+    Date: 22 Jan 2021
+    Number of hours: 3
+    Name of team member: Linda
+    Brief note on what you worked on: Text mining from yle.fi
