@@ -44,3 +44,8 @@
     Number of hours: 1
     Name of team member: Mája
     Brief note on what you worked on: HTML code
+
+    Date: 25 Jan 2021
+    Number of hours: too many
+    Name of team member: Linda
+    Brief note on what you worked on: HTML code
