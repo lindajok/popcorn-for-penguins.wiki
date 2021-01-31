@@ -1,5 +1,6 @@
 An overview of our progress and a simple time tracker.
 
+# WEEK1
     Date: 28 Jan 2021
     Number of hours: 2
     Name of team member: Mája, Anna-Erika, Linda
