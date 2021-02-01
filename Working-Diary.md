@@ -31,7 +31,7 @@
     Date: 31 Jan 2021
     Number of hours: 2.5
     Name of team member: Mája
-    Brief note on what you worked on: cleaned the code a bit, completed issue #6, #10, and #9
+    Brief note on what you worked on: cleaned the code a bit, completed issues #6, #10, and #9
 
 ## WEEK 1
 
