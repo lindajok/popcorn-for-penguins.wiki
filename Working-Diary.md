@@ -36,7 +36,7 @@
     Date: 3 Feb 2021
     Number of hours: 2
     Name of team member: Linda
-    Brief note on what you worked on: issues #11 and #4 (catch error, list of unknown words and other stuff that did not work)
+    Brief note on what you worked on: Issues #11 and #4 (catch error, list of unknown words and other stuff that did not work)
 
 ## WEEK 1
 
