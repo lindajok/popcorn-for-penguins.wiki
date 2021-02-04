@@ -1,7 +1,7 @@
 ### An overview of our progress and a simple time tracker.
 
 ## WEEK 3
-    Date: 28 Jan 2021
+    Date: 4 Feb 2021
     Number of hours: 2
     Name of team member: Mája, Anna-Erika, Linda
     Brief note on what you worked on: Starting with the week 3 assignments (user input, loop, quit, print     
