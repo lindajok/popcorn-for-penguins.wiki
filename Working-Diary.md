@@ -4,7 +4,7 @@
     Date: 4 Feb 2021
     Number of hours: 2
     Name of team member: Mája, Anna-Erika, Linda
-    Brief note on what you worked on: Starting with the week 3 assignments (user input, loop, quit, print     
+    Brief note on what you worked on: Starting with the week 3 assignments (index docs, user input, loop, quit, print     
     contents of retrieved documents)
 
 ## WEEK 2
