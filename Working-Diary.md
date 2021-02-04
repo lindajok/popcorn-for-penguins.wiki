@@ -33,6 +33,11 @@
     Name of team member: Mája
     Brief note on what you worked on: cleaned the code a bit, completed issues #6, #10, and #9
 
+    Date: 31 Jan 2021
+    Number of hours: 2
+    Name of team member: Linda
+    Brief note on what you worked on: issues #11 and #4 (catch error, list of unknown words and other stuff that did not work)
+
 ## WEEK 1
 
     Date: 22 Jan 2021
@@ -49,3 +54,4 @@
     Number of hours: too many
     Name of team member: Linda
     Brief note on what you worked on: HTML code
+
