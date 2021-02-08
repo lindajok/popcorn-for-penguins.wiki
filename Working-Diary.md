@@ -50,6 +50,11 @@
     Name of team member: Linda
     Brief note on what you worked on: Issues #11 and #4 (catch error, list of unknown words and other stuff that did not work)
 
+    Date: 8 Feb 2021
+    Number of hours: 1
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: A lot of stuff that did not work at all, mostly regarding issue #4.
+
 ## WEEK 1
 
     Date: 22 Jan 2021
