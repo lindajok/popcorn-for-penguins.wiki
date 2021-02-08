@@ -7,6 +7,11 @@
     Brief note on what you worked on: Starting with the week 3 assignments (index docs, user input, loop, quit, print     
     contents of retrieved documents)
 
+    Date: 8 Feb 2021
+    Number of hours: 4
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: Issue #13: Document snippet created, tried out a bunch of other stuff related to the relevance search engine.
+
 ## WEEK 2
     Date: 28 Jan 2021
     Number of hours: 2
