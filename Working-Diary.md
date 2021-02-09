@@ -12,6 +12,11 @@
     Name of team member: Anna-Erika
     Brief note on what you worked on: Issue #13: Document snippet created, tried out a bunch of other stuff related to the relevance search engine.
 
+    Date: 9 Feb 2021
+    Number of hours: 3
+    Name of team member: Mája
+    Brief note on what you worked on: Edited Gutenberg books data and merged them into one file, worked on issues #12, #17, #18
+
 ## WEEK 2
     Date: 28 Jan 2021
     Number of hours: 2
