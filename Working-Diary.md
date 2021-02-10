@@ -30,7 +30,7 @@
     Date: 10 Feb 2021
     Number of hours: 4
     Name of team member: Linda
-    Brief note on what you worked on: Studied tokenization, stemming and lemmatizing; merged features in different functions together; tried to detect bugs; change printing function and other
+    Brief note on what you worked on: Studied tokenization, stemming and lemmatizing; merged features in different functions together; tried to detect bugs; print original documents
 
 ## WEEK 2
     Date: 28 Jan 2021
