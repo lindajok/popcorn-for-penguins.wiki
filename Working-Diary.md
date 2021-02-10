@@ -28,9 +28,9 @@
     Brief note on what you worked on: Went through nltk documentation and tried to implement tokenization and stemming functions (issue #13)
 
     Date: 10 Feb 2021
-    Number of hours: 
+    Number of hours: 4
     Name of team member: Linda
-    Brief note on what you worked on: Studied tokenization, stemming and lemmatizing; merged features in different functions together (issue #13); tried to detect bugs; change printing function
+    Brief note on what you worked on: Studied tokenization, stemming and lemmatizing; merged features in different functions together; tried to detect bugs; change printing function and other
 
 ## WEEK 2
     Date: 28 Jan 2021
