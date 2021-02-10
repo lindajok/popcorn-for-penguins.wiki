@@ -17,6 +17,11 @@
     Name of team member: Mája
     Brief note on what you worked on: Edited Gutenberg books data and merged them into one file, worked on issues #12, #17, #18
 
+    Date: 10 Feb 2021
+    Number of hours: 1,5
+    Name of team member: Mája
+    Brief note on what you worked on: Went through nltk documentation and tried to implement tokenization and stemming functions (issue #13)
+
 ## WEEK 2
     Date: 28 Jan 2021
     Number of hours: 2
