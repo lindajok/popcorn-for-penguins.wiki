@@ -7,7 +7,7 @@
     Brief note on what you worked on: Starting with the week 3 assignments (index docs, user input, loop, quit, print     
     contents of retrieved documents)
 
-    Date: 4 Feb 2021
+    Date: 10 Feb 2021
     Number of hours: 2
     Name of team member: Linda
     Brief note on what you worked on: Tried to do week2 assignment but did not come up with a solution
