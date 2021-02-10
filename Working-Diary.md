@@ -7,6 +7,11 @@
     Brief note on what you worked on: Starting with the week 3 assignments (index docs, user input, loop, quit, print     
     contents of retrieved documents)
 
+    Date: 4 Feb 2021
+    Number of hours: 2
+    Name of team member: Linda
+    Brief note on what you worked on: Tried to do week2 assignment but did not come up with a solution
+
     Date: 8 Feb 2021
     Number of hours: 4
     Name of team member: Anna-Erika
@@ -21,6 +26,11 @@
     Number of hours: 1,5
     Name of team member: Mája
     Brief note on what you worked on: Went through nltk documentation and tried to implement tokenization and stemming functions (issue #13)
+
+    Date: 4 Feb 2021
+    Number of hours: 
+    Name of team member: Linda
+    Brief note on what you worked on: Studied tokenization, stemming and lemmatizing; merged features in different functions together (issue #13); tried to detect bugs; change printing function
 
 ## WEEK 2
     Date: 28 Jan 2021
