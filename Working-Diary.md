@@ -2,7 +2,7 @@
 
 ## WEEK 4
     Date: 11 Feb 2021
-    Number of hours: 2
+    Number of hours: 3
     Name of team member: Mája, Anna-Erika, Linda
     Brief note on what you worked on: Crying over Flask not working
 
