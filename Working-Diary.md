@@ -6,6 +6,11 @@
     Name of team member: Mája, Anna-Erika, Linda
     Brief note on what you worked on: Crying over Flask not working
 
+    Date: 11 Feb 2021
+    Number of hours: 2
+    Name of team member: Linda
+    Brief note on what you worked on: Added gutenberg.txt as our documents, modified the code, added issues and README.md file
+
 ## WEEK 3
     Date: 4 Feb 2021
     Number of hours: 2
