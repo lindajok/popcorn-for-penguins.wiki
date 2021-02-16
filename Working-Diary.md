@@ -11,6 +11,11 @@
     Name of team member: Linda
     Brief note on what you worked on: Added gutenberg.txt as our documents, modified the code, added issues and README.md file
 
+    Date: 16 Feb 2021
+    Number of hours: 2
+    Name of team member: Mája
+    Brief note on what you worked on: Worked on boolean search tasks (issues #11 and #4), made the week 2 code clearer
+
 ## WEEK 3
     Date: 4 Feb 2021
     Number of hours: 2
