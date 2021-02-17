@@ -53,6 +53,11 @@
     Name of team member: Linda
     Brief note on what you worked on: Studied tokenization, stemming and lemmatizing; merged features in different functions together; tried to detect bugs; print original documents
 
+    Date: 10 Feb 2021
+    Number of hours: 2
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: Studied documentation presented on the course; tried creating a well-working snippet...
+
 ## WEEK 2
     Date: 28 Jan 2021
     Number of hours: 2
