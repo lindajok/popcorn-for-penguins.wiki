@@ -7,9 +7,9 @@
     Brief note on what you worked on: Development discussion 🙂
 
     Date: 18 Feb 2021
-    Number of hours: 1.5
+    Number of hours: 2
     Name of team member: Linda
-    Brief note on what you worked on: Closed issue #23 (unknown word), added ignore uppercase to boolean search, cleaned code
+    Brief note on what you worked on: Closed issue #23 (unknown word), added ignore uppercase to boolean search, added css file, cleaned code
 
 ## WEEK 4
     Date: 11 Feb 2021
