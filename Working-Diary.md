@@ -9,7 +9,7 @@
     Date: 18 Feb 2021
     Number of hours: 1
     Name of team member: Linda
-    Brief note on what you worked on: Unknown word thing
+    Brief note on what you worked on: Issue #23 (unknown word)
 
 ## WEEK 4
     Date: 11 Feb 2021
