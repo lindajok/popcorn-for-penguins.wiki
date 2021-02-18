@@ -35,7 +35,7 @@
     Date: 17 Feb 2021
     Number of hours: 4
     Name of team member: Linda
-    Brief note on what you worked on: Tried to understand frameworks, Flask, jinja
+    Brief note on what you worked on: Change printing, studying frameworks, Flask, jinja
 
 
 ## WEEK 3
