@@ -27,7 +27,6 @@
     Name of team member: Mája
     Brief note on what you worked on: Worked on boolean search tasks (issues #11 and #4), made the week 2 code clearer
 
-
     Date: 17 Feb 2021
     Number of hours: 3.5
     Name of team member: Anna-Erika
