@@ -5,6 +5,12 @@
     Number of hours: 2
     Name of team member: Mája, Anna-Erika, Linda
     Brief note on what you worked on: Development discussion 🙂
+
+    Date: 18 Feb 2021
+    Number of hours: 1
+    Name of team member: Linda
+    Brief note on what you worked on: Unknown word thing
+
 ## WEEK 4
     Date: 11 Feb 2021
     Number of hours: 3
