@@ -34,9 +34,9 @@
     Brief note on what you worked on: Worked on creating a boolean search engine that handles issue #11, but only supports uppercase operators. Tried to handle issue #4 but it didn't work, yet.
 
     Date: 17 Feb 2021
-    Number of hours: 
+    Number of hours: 4
     Name of team member: Linda
-    Brief note on what you worked on: Flask
+    Brief note on what you worked on: Tried to understand frameworks, Flask, jinja
 
 
 ## WEEK 3
