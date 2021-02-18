@@ -4,7 +4,7 @@
     Date: 18 Feb 2021
     Number of hours: 2
     Name of team member: Mája, Anna-Erika, Linda
-    Brief note on what you worked on: Development discussion :)
+    Brief note on what you worked on: Development discussion :penguin:
 
 ## WEEK 4
     Date: 11 Feb 2021
