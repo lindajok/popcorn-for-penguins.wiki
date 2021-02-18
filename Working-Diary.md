@@ -2,7 +2,7 @@
 
 ## WEEK 5
     Date: 18 Feb 2021
-    Number of hours: 3
+    Number of hours: 2
     Name of team member: Mája, Anna-Erika, Linda
     Brief note on what you worked on: Development discussion :)
 
