@@ -11,7 +11,7 @@
     Name of team member: Linda
     Brief note on what you worked on: Closed issue #23 (unknown word), added ignore uppercase to boolean search, added css file, cleaned code
 
-    Date: 18 Feb 2021
+    Date: 19 Feb 2021
     Number of hours: 2
     Name of team member: Linda
     Brief note on what you worked on: Function for suggesting similar words if an unknown word is typed
