@@ -16,6 +16,11 @@
     Name of team member: Linda
     Brief note on what you worked on: Function for suggesting similar words if an unknown word is typed
 
+    Date: 21 Feb 2021
+    Number of hours: 2
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: Studying Jinja and tutorials. Didn't push anything, I added some css but the code doesn't currently yet work.
+
 ## WEEK 4
     Date: 11 Feb 2021
     Number of hours: 3
