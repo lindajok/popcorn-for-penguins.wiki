@@ -26,6 +26,11 @@
     Name of team member: Mája
     Brief note on what you worked on: Wildcard search algorithms research, searching for suitable code, planning adjustments of the code to make it work to our needs
 
+    Date: 22 Feb 2021
+    Number of hours: 5
+    Name of team member: Linda
+    Brief note on what you worked on: Multiword phrase (#15), suggest similar word with highest tf-idf
+
 ## WEEK 4
     Date: 11 Feb 2021
     Number of hours: 3
