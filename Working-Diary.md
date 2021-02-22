@@ -22,9 +22,9 @@
     Brief note on what you worked on: Studying Jinja and tutorials. Didn't push anything, I added some css but the code doesn't currently work yet.
 
     Date: 22 Feb 2021
-    Number of hours: 
+    Number of hours: 3
     Name of team member: Mája
-    Brief note on what you worked on: Wildcard search algorithms research
+    Brief note on what you worked on: Wildcard search algorithms research, searching for suitable code, planning adjustments of the code to make it work to our needs
 
 ## WEEK 4
     Date: 11 Feb 2021
