@@ -21,6 +21,11 @@
     Name of team member: Anna-Erika
     Brief note on what you worked on: Studying Jinja and tutorials. Didn't push anything, I added some css but the code doesn't currently work yet.
 
+    Date: 22 Feb 2021
+    Number of hours: 
+    Name of team member: Mája
+    Brief note on what you worked on: Wildcard search algorithms research
+
 ## WEEK 4
     Date: 11 Feb 2021
     Number of hours: 3
