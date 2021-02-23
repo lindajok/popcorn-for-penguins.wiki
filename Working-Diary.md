@@ -32,9 +32,9 @@
     Brief note on what you worked on: Multiword phrase (#15), suggest similar word with highest tf-idf
 
     Date: 23 Feb 2021
-    Number of hours: 5
+    Number of hours: 7
     Name of team member: Mája
-    Brief note on what you worked on: Wildcard searches, putting boolean search into Flask (coudn't make it work, nothing pushed)
+    Brief note on what you worked on: Wildcard searches (didn't push anything), putting boolean search into Flask (didn't do much)
 
 ## WEEK 4
     Date: 11 Feb 2021
