@@ -36,6 +36,11 @@
     Name of team member: Mája
     Brief note on what you worked on: Wildcard searches (didn't push anything), putting boolean search into Flask (didn't do much)
 
+    Date: 23 Feb 2021
+    Number of hours: 5
+    Name of team member: Linda
+    Brief note on what you worked on: Unknown word(s) with relevance search and planning other stuff
+
 ## WEEK 4
     Date: 11 Feb 2021
     Number of hours: 3
