@@ -42,7 +42,7 @@
     Brief note on what you worked on: Unknown word(s) with relevance search, css and planning other stuff
 
     Date: 24 Feb 2021
-    Number of hours: 5
+    Number of hours: 4
     Name of team member: Linda, Anna, Mája
     Brief note on what you worked on: Final project brainstorming
 
