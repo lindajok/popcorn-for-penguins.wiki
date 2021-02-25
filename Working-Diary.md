@@ -1,10 +1,14 @@
 ### An overview of our progress and a simple time tracker.
 ## WEEK 6
-    Date: 18 Feb 2021
+    Date: 25 Feb 2021
     Number of hours: 4
     Name of team member: Linda
     Brief note on what you worked on: Jinja and Flask printing, css, documents list of dicts format etc
 
+    Date: 25 Feb 2021
+    Number of hours: 1
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: Web scraping
 
 ## WEEK 5
     Date: 18 Feb 2021
