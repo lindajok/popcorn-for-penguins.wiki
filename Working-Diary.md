@@ -3,7 +3,7 @@
     Date: 18 Feb 2021
     Number of hours: 4
     Name of team member: Linda
-    Brief note on what you worked on: Jinja and Flask printing, documents list of dicts format etc
+    Brief note on what you worked on: Jinja and Flask printing, css, documents list of dicts format etc
 
 
 ## WEEK 5
