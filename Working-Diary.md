@@ -46,6 +46,11 @@
     Name of team member: Linda, Anna, Mája
     Brief note on what you worked on: Final project brainstorming
 
+    Date: 24 Feb 2021
+    Number of hours: 2
+    Name of team member: Linda
+    Brief note on what you worked on: Flask and Jinja
+
 ## WEEK 4
     Date: 11 Feb 2021
     Number of hours: 3
