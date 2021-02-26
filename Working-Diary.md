@@ -20,6 +20,11 @@
     Name of team member: Linda
     Brief note on what you worked on: Add stemming and print original docs, own functions to features
 
+    Date: 26 Feb 2021
+    Number of hours: 4
+    Name of team member: Linda
+    Brief note on what you worked on: Recipes scraping
+
 ## WEEK 5
     Date: 18 Feb 2021
     Number of hours: 2
