@@ -22,7 +22,7 @@
 
     Date: 26 Feb 2021
     Number of hours: 4
-    Name of team member: Linda
+    Name of team member: Mája
     Brief note on what you worked on: Recipes scraping
 
 ## WEEK 5
