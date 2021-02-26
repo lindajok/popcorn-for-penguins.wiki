@@ -15,6 +15,11 @@
     Name of team member: Mája
     Brief note on what you worked on: Preparing final project folder, setting up virtual environment, creating to-do cards in the project section, web scraping
 
+    Date: 26 Feb 2021
+    Number of hours: 2
+    Name of team member: Linda
+    Brief note on what you worked on: Add stemming and print original docs
+
 ## WEEK 5
     Date: 18 Feb 2021
     Number of hours: 2
