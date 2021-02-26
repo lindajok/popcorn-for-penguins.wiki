@@ -16,7 +16,7 @@
     Brief note on what you worked on: Preparing final project folder, setting up virtual environment, creating to-do cards in the project section, web scraping
 
     Date: 26 Feb 2021
-    Number of hours: 2
+    Number of hours: 2.5
     Name of team member: Linda
     Brief note on what you worked on: Add stemming and print original docs, own functions to features
 
