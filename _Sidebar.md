@@ -1,5 +1,5 @@
 ### [Home](https://github.com/lindajok/popcorn-for-penguins/wiki)
 
-### Work-related stuff:
+### Work-related:
 
-[Working diary](https://github.com/lindajok/popcorn-for-penguins/wiki/Working-Diary)
+[Working Diary](https://github.com/lindajok/popcorn-for-penguins/wiki/Working-Diary)
