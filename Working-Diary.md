@@ -30,6 +30,11 @@
     Name of team member: Mája
     Brief note on what you worked on: Transforming the recipes CSV file into a better format for further processing in our Python code, started with Wiki documentation
 
+    Date: 1 Mar 2021
+    Number of hours: 1
+    Name of team member: Mája
+    Brief note on what you worked on: Stemming function
+
 ## WEEK 5
     Date: 18 Feb 2021
     Number of hours: 2
