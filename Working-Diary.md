@@ -25,15 +25,30 @@
     Name of team member: Mája
     Brief note on what you worked on: Studying Web Scraper documentation, recipes scraping
 
+    Date: 27 Feb 2021
+    Number of hours: 3
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: Preparing and cleaning scraped data
+
     Date: 28 Feb 2021
     Number of hours: 4,5
     Name of team member: Mája
     Brief note on what you worked on: Transforming the recipes CSV file into a better format for further processing in our Python code, started with Wiki documentation
 
+    Date: 28 Feb 2021
+    Number of hours: 2
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: Created logo (not directly related to programming)
+
     Date: 1 Mar 2021
     Number of hours: 5
     Name of team member: Mája
     Brief note on what you worked on: Stemming function, loooads of nested ifs, deleting stemming function, working on data files, writing functions to titles, ingredients, and methods handling, working on our wiki and documentation
+
+    Date: 1 Mar 2021
+    Number of hours: 3
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: CSS penguin hover effect, didn't get anything to work. #r.i.p.
 
 ## WEEK 5
     Date: 18 Feb 2021
