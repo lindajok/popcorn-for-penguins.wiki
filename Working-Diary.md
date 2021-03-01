@@ -33,7 +33,7 @@
     Date: 1 Mar 2021
     Number of hours: 1
     Name of team member: Mája
-    Brief note on what you worked on: Stemming function
+    Brief note on what you worked on: Stemming function, loooads of nested ifs
 
 ## WEEK 5
     Date: 18 Feb 2021
