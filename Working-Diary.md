@@ -31,9 +31,9 @@
     Brief note on what you worked on: Transforming the recipes CSV file into a better format for further processing in our Python code, started with Wiki documentation
 
     Date: 1 Mar 2021
-    Number of hours: 1
+    Number of hours: 5
     Name of team member: Mája
-    Brief note on what you worked on: Stemming function, loooads of nested ifs
+    Brief note on what you worked on: Stemming function, loooads of nested ifs, deleting stemming function, working on data files, writing functions to titles, ingredients, and methods handling, working on our wiki and documentation
 
 ## WEEK 5
     Date: 18 Feb 2021
