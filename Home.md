@@ -4,7 +4,7 @@ Popcorn for Penguins is a repository created for Building NLP Applications class
 
 Over the weeks, we have learnt about different tools and methods which we could use for building our very first search engine. You can see our code related to practice purposes in the weekly folders. 
 
-In the tomato_engine folder, you will find our very first specialized search engine. Tomato search engine contains nearly 1000 recipes which you can search through and find the perfect meal for today!
+In the tomato_engine folder, you will find our very first specialized search engine. Tomato search engine contains nearly 1000 recipes which you can search through and find the perfect meal!
 
 ## Working Diary
 
