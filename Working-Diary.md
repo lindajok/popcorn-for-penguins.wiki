@@ -50,6 +50,11 @@
     Name of team member: Anna-Erika
     Brief note on what you worked on: CSS penguin hover effect, didn't get anything to work. #r.i.p.
 
+    Date: 1 Mar 2021
+    Number of hours: 1
+    Name of team member: Mája
+    Brief note on what you worked on: Printing of recipes
+
 ## WEEK 5
     Date: 18 Feb 2021
     Number of hours: 2
