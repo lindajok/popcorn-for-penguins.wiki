@@ -55,6 +55,11 @@
     Name of team member: Mája
     Brief note on what you worked on: Printing of recipes
 
+    Date: 3 Mar 2021
+    Number of hours: 4
+    Name of team member: Linda
+    Brief note on what you worked on: Format printing, css, jinja, everything
+
 ## WEEK 5
     Date: 18 Feb 2021
     Number of hours: 2
