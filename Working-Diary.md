@@ -60,6 +60,11 @@
     Name of team member: Linda
     Brief note on what you worked on: Format printing, css, jinja, everything
 
+    Date: 2 Mar 2021
+    Number of hours: 1
+    Name of team member: Linda
+    Brief note on what you worked on: Changes to formatting and printing
+
 ## WEEK 5
     Date: 18 Feb 2021
     Number of hours: 2
