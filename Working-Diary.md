@@ -1,4 +1,12 @@
 ### An overview of our progress and a simple time tracker.
+
+## WEEK 7
+
+    Date: 
+    Number of hours: 
+    Name of team member:
+    Brief note on what you worked on:
+
 ## WEEK 6
     Date: 25 Feb 2021
     Number of hours: 4
