@@ -2,10 +2,15 @@
 
 ## WEEK 7
 
-    Date: 
-    Number of hours: 
-    Name of team member:
-    Brief note on what you worked on:
+    Date: 10 Mar 2021
+    Number of hours: 1
+    Name of team member: Mája
+    Brief note on what you worked on: Plotting tutorials, documentation
+
+    Date: 13 Mar 2021
+    Number of hours: 3
+    Name of team member: Mája
+    Brief note on what you worked on: Plotting (pie chart), documentation, cleaning our repo (literally)
 
 ## WEEK 6
     Date: 25 Feb 2021
