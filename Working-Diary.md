@@ -32,6 +32,11 @@
     Name of team member: Linda
     Brief note on what you worked on: Stemming and exact match, open recipes in a new page, clean strings, other
 
+    Date: 14 Mar 2021
+    Number of hours: 5
+    Name of team member: Mája
+    Brief note on what you worked on: Plotting, README, documentation
+
 ## WEEK 6
     Date: 25 Feb 2021
     Number of hours: 4
