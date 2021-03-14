@@ -23,7 +23,7 @@
     Brief note on what you worked on: Plotting (pie chart), documentation, cleaning our repo (literally)
 
     Date: 13 Mar 2021
-    Number of hours: 1
+    Number of hours: 2
     Name of team member: Anna-Erika
     Brief note on what you worked on: UI
 
