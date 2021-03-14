@@ -27,6 +27,11 @@
     Name of team member: Anna-Erika
     Brief note on what you worked on: UI
 
+    Date: 14 Mar 2021
+    Number of hours: 
+    Name of team member: Linda
+    Brief note on what you worked on: Stemming and exact match, click recipe open in a new page
+
 ## WEEK 6
     Date: 25 Feb 2021
     Number of hours: 4
