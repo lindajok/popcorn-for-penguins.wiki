@@ -2,7 +2,7 @@
 
 ### Documentation
 
-[Week Folders](https://github.com/lindajok/popcorn-for-penguins/wiki/Week-Folders)
+Coming soon!
 
 ### Work-related
 
