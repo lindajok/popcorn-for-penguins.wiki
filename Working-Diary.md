@@ -7,10 +7,25 @@
     Name of team member: Mája
     Brief note on what you worked on: Plotting tutorials, documentation
 
+    Date: 11 Mar 2021
+    Number of hours: 3
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: Added navigation bar and created new pages ('about' & 'recommendations')
+
+    Date: 12 Mar 2021
+    Number of hours: 2
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: Plotting attempts
+
     Date: 13 Mar 2021
     Number of hours: 3
     Name of team member: Mája
     Brief note on what you worked on: Plotting (pie chart), documentation, cleaning our repo (literally)
+
+    Date: 13 Mar 2021
+    Number of hours: 1
+    Name of team member: Anna-Erika
+    Brief note on what you worked on: UI
 
 ## WEEK 6
     Date: 25 Feb 2021
