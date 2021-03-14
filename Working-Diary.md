@@ -28,9 +28,9 @@
     Brief note on what you worked on: UI
 
     Date: 14 Mar 2021
-    Number of hours: 
+    Number of hours: 7
     Name of team member: Linda
-    Brief note on what you worked on: Stemming and exact match, click recipe to open in a new page
+    Brief note on what you worked on: Stemming and exact match, open recipes in a new page, clean strings, other
 
 ## WEEK 6
     Date: 25 Feb 2021
